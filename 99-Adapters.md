@@ -22,12 +22,9 @@ This makes it possible to reuse mature tools such as `flashrom`, `avrdude`, `Ope
 
 ## Web Serial Tools
 
-
 Some adapter modes can also be used directly from a web browser through the [ESP32 Bit Pirate Web Tools](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/), without installing additional desktop software. It works with ESP32 Bit Pirate and any other compatible devices.
+
 <img width="600" alt="ESP32 Bit Pirate Web Serial Tools" src="https://github.com/user-attachments/assets/ee94594c-ee26-48f3-bd19-2182e74c8183" />
-
-
-
 
 # Available USB adapters
 
@@ -39,6 +36,7 @@ Some adapter modes can also be used directly from a web browser through the [ESP
 - [USB IR Toy / LIRC adapter](#usb-ir-toy--lirc-adapter)
 - [SubGHz Raw CDC CC1101 adapter](#subghz-raw-cdc-cc1101-adapter)
 - [BPIO2 GPIO/I2C/SPI adapter](#bpio2-gpio--i2c--spi-adapter)
+- [ESP SDR adapter](#esp-sdr-adapter)
 
 ## USB-UART adapter
 
@@ -596,3 +594,54 @@ SPI supports:
 - Half-duplex and full-duplex transfers.
 - Preset or custom clock speeds up to 40 MHz.
 - 8-bit transfers.
+
+
+
+---
+
+## ESP SDR adapter
+
+### Description
+
+The ESP SDR adapter exposes the ESP32-S3 radio over USB CDC using the firmware-specific `BPRF1` protocol.
+
+It provides low-level I/Q captures for spectrum analysis, waterfall display, wideband scanning, and RF experiments. The ESP32-S3 is fundamentally a 2.4 GHz radio; tuning outside that region is experimental and should not be treated like a calibrated wideband SDR. Antenna quality also has a major impact on what can be observed.
+
+### What it is useful for
+
+- Capturing raw I/Q samples from the ESP32-S3 radio.
+- Viewing live spectrum and waterfall data.
+- Sweeping a wide frequency range by repeatedly retuning the radio.
+- Experimenting with receive bandwidth, sample rate, and RF gain.
+- Investigating the ESP32-S3 RF frontend outside its normal Wi-Fi use case.
+
+### Compatible tools
+
+- [Web ESP SDR](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/esp-sdr/)
+- Custom serial clients or scripts implementing the `BPRF1` protocol
+
+For normal use, the **Web ESP SDR** tool is recommended. It handles the protocol directly and provides the spectrum, waterfall, wideband analyzer, gain controls, and other SDR-specific processing in the browser.
+
+### Serial protocol
+
+`BPRF1` uses simple line-oriented ASCII commands for control and binary `BPRF` frames for high-rate I/Q captures.
+
+Typical commands include:
+
+| Command | Description |
+|---|---|
+| `INFO` | Show adapter and RF capabilities. |
+| `IQ <MHz>` | Capture 256 I/Q samples as text. |
+| `FFT <MHz>` | Capture and return a 256-point FFT. |
+| `RAW2 <MHz> <samples> [format]` | Capture one binary I/Q block. |
+| `STREAM2 <MHz> <samples> [format]` | Continuously capture binary I/Q blocks. |
+| `TUNE <MHz>` | Change center frequency while streaming. |
+| `STOP` | Stop the active stream. |
+| `RATE <80\|40\|16>` | Select the nominal RF sample rate in MS/s. |
+| `BANDWIDTH <AUTO\|WIDE\|13..69>` | Configure the receive filter bandwidth. |
+| `GAIN HARDWARE` | Restore hardware-controlled gain. |
+| `GAIN MANUAL <index>` | Select a manual PHY gain index. |
+| `RFSTATE` | Report the current RF state. |
+| `REBOOT` | Reboot back into the normal firmware flow. |
+
+Binary captures support `RAW32` and the more compact `IQ10_PACKED` sample format. Frames begin with the `BPRF` magic and include capture metadata such as center frequency, sample rate, sample count, capture time, bandwidth, and sample format.

@@ -36,6 +36,7 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - [Use the logic analyzer with PulseView](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-logic-analyzer-pulseview/)
 - [Use OpenOCD adapter mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-openocd-jtag-adapter/)
 - [Use the SubGHz Raw CDC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-subghz-raw-cdc-adapter/)
+- [Use the SDR raw 2.4Ghz adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-esp-sdr-usb-adapter/)
 
 ## 📝 Notes
 

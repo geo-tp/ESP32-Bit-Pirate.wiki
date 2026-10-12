@@ -20,7 +20,7 @@ The expander acts as a **radio coprocessor**, extending the capabilities of the 
 
 Use the [ESP32 Bit Pirate WebFlasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/) and select **ESP32 Bus Expander (ESP32-C5/C6, at least 4MB flash, no PSRAM needed)**.
 
-- [Bridge the ESP32 Expander](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-esp32-c5-expander/)
+[Bridge the ESP32 Expander](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-esp32-c5-expander/)
 
 ### ESP32-C5
 

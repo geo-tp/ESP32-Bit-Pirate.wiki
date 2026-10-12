@@ -76,7 +76,9 @@ These visuals can be **freely used in blog posts, documentation, videos, or arti
 
 <img width="800" alt="The Web SPI Flash Programmer" src="https://github.com/user-attachments/assets/9a4e8729-47fb-434e-a15c-60dab71f66a7" />
 
+<img width="800" alt="esp-tool" src="https://github.com/user-attachments/assets/84e610d9-8522-4627-9a62-5bf362920c8c" />
 
+<img width="800" alt="esp-sdr" src="https://github.com/user-attachments/assets/7b40ca0a-7eac-4f65-b9be-e3722e73f376" />
 
 </details>
 

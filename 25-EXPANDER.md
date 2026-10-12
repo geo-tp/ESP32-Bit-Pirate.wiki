@@ -18,8 +18,8 @@ The expander acts as a **radio coprocessor**, extending the capabilities of the 
 ## ⚡ Flash it
 
 
-Use the [ESP32 Bit Pirate WebFlasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/) and select **ESP32 Bus Expander (ESP32-C5, at least 4MB flash, no PSRAM needed)**.
+Use the [ESP32 Bit Pirate WebFlasher](https://geo-tp.github.io/ESP32-Bit-Pirate/webflasher/) and select **ESP32 Bus Expander (ESP32-C5/C6, at least 4MB flash, no PSRAM needed)**.
 
-Once it's done, you can connect the ESP32 Bus Expander **(RX9/TX10)** to the ESP32 Bit Pirate.
+Once it's done, you can connect the ESP32 Bus Expander **C5 (RX9/TX10)** or **C6 RX19/TX18** to the ESP32 Bit Pirate.
 
 - [Bridge the ESP32-C5 Expander](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/bridge-esp32-c5-expander/)

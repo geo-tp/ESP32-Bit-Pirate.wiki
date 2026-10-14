@@ -645,3 +645,6 @@ Typical commands include:
 | `REBOOT` | Reboot back into the normal firmware flow. |
 
 Binary captures support `RAW32` and the more compact `IQ10_PACKED` sample format. Frames begin with the `BPRF` magic and include capture metadata such as center frequency, sample rate, sample count, capture time, bandwidth, and sample format.
+
+This adapter builds on the discovery of the undocumented internal ESP32-S3's internal radio functions:
+https://espargos.net/espsdr/

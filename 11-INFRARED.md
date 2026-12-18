@@ -4,6 +4,8 @@
 This mode allows communication using infrared signals to send and receive remote control commands.  
 It supports sending specific codes, learning signals from remotes, broadcasting Device-B-Gone codes, wide protocol selection, and universal remote builtin.
 
+For more features in the browser, see the web tool : [Web Infrared Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/infrared-lab/)
+
 
 ## 🧩 Commands
 Arguments in `< >` are required, while arguments in `[ ]` are optional.

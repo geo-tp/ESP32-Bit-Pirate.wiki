@@ -37,6 +37,8 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - [Use OpenOCD adapter mode](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-openocd-jtag-adapter/)
 - [Use the SubGHz Raw CDC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-subghz-raw-cdc-adapter/)
 - [Use the SDR raw 2.4Ghz adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-esp-sdr-usb-adapter/)
+- [Inspect signals with the SUBGHZ Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/inspect-subghz-raw-web-lab/)
+- [Find RF activity with the SUBGHZ Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-subghz-spectrum-web-lab/)
 
 ## 📝 Notes
 

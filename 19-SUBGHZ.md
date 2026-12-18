@@ -33,6 +33,8 @@ Arguments in `< >` are required, while arguments in `[ ]` are optional.
 - [Record a SubGHz signal to LittleFS](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/record-subghz-signal-littlefs/)
 - [Load a Flipper SubGHz .sub file](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/load-subghz-flipper-sub-file/)
 - [Use the SubGHz Raw CDC adapter](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/use-subghz-raw-cdc-adapter/)
+- [Inspect signals with the SUBGHZ Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/inspect-subghz-raw-web-lab/)
+- [Find RF activity with the SUBGHZ Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/recipes/scan-subghz-spectrum-web-lab/)
 
 ## ⚠️ Important Warning (Jamming / Transmission)
 

@@ -7,8 +7,10 @@ RFID mode targets **13.56 MHz NFC/RFID** tags using the **PN532** reader (I²C
 
 | Command  | Description |
 |----------|-------------|
-| `read`   | Polls for a tag and prints **UID / ATQA / SAK / Type** every ~300 ms (press **ENTER** to stop) |
+| `scan`   | Polls for a tag and prints **UID / ATQA / SAK / Type** every ~300 ms (press **ENTER** to stop) |
+| `read`   | Read tag sectors with authentication key |
 | `write`  | Two flows: **UID (magic card)** or **Block/Page data** write (prompts for family, index, and hex data) |
+| `bruteforce`   | Attempt to bruteforce the tag authentication keys with more than 2500 knwown public keys |
 | `clone`  | **UID clone**: read a **source** tag, then write its UID to a **target** (requires **magic** MIFARE card) |
 | `erase`  | Wipes user data on the tag (Classic or NTAG/Ultralight) once the tag is detected |
 | `config` | Interactive setup of **I²C pins (SDA/SCL)** and PN532 initialization |

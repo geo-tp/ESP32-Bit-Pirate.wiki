@@ -365,7 +365,7 @@ It can be used to receive, inspect, and transmit infrared remote-control signals
 - `irrecord`
 - `irsend`
 - `lircd`
-- Other LIRC-compatible tools
+- [Web Infrared Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/infrared-lab/)
 
 ### Wiring
 
@@ -423,7 +423,7 @@ In other words, this mode is mainly a **USB control interface for the CC1101**, 
 
 ### Compatible tools
 
-There is no standard desktop tool specifically targeting this protocol yet.
+- [Web Subghz Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/subghz-lab/)
 
 Useful host-side tools are mostly generic serial tools:
 

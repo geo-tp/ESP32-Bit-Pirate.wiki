@@ -2,6 +2,8 @@
 
 Sub-GHz refers to radio frequencies below 1 GHz—common bands including **315 MHz**, **433 MHz**, **868 MHz (EU)** and **902–928 MHz (US)**. This mode works with the **CC1101** sub‑GHz radio module.
 
+For more features in the browser, see the web tool : [Web SubGhz Lab](https://geo-tp.github.io/ESP32-Bit-Pirate/web-tools/subghz-lab/)
+
 ---
 
 ## 🧩 Commands
